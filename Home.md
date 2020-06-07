@@ -11,10 +11,15 @@ Welcome to the bxie-academic wiki!
 
 ## Publications
 See [Academic Docs: Publications](https://sourcethemes.com/academic/docs/managing-content/#create-a-publication).
-* Append to `static/files/publications.bib`
-* Edit month
-* I change the bibtex key to of the format <conference abbreviation>+<YYYY> (e.g. "chi2019"), because it is used for the URL.
-* There are custom improvements including tagging and adding descriptions as "abstracts" which would be nice.
+1. Append bibtex to `static/files/publications.bib`
+2. Edit bibtex:
+  1. Add `month` field
+  2. Change the bibtex key to of the format <conference abbreviation>+<YYYY> (e.g. "chi2019"), because it is used for the URL.
+3. From project directory, run this command: `academic import --bibtex static/files/publications.bib`
+
+New publication should appear on the list of publications now.
+
+TODO: There are custom improvements including tagging and adding descriptions as "abstracts" which would be nice.
 
 ## Projects
 Projects live as a directory in `content/project`. Easiest
